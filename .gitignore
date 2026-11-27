@@ -1,0 +1,22 @@
+# 手元の作業用（公開しない）
+_旧版/
+Backup/
+.claude/
+.tdmcp/
+PL_開発*.toe
+EXR_試験*.toe
+docs/movies/*_src.mov
+
+# DracoPy（各自で入れる）
+_lib/
+
+# ダウンロードしたタイルと、変換したもの
+plateau_cache/
+gsi_cache/
+
+# TouchDesigner が保存のたびに作る番号付きの .toe
+*.[0-9].toe
+*.[0-9][0-9].toe
+
+__pycache__/
+.DS_Store
