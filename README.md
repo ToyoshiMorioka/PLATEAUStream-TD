@@ -243,6 +243,12 @@ print(info['bldg:usage'], info['bldg:measuredHeight'], info['bldg:address'])
 - 国土地理院「地理院タイル（標高タイル、全国最新写真（シームレス））」を加工して作成
 - DracoPy（Apache-2.0）
 
+## 要望・不具合
+
+要望や不具合は、[Issue](https://github.com/ToyoshiMorioka/PLATEAUStream-TD/issues/new/choose) で送ってください。「不具合」と「要望」の書式があります。日本語でも英語でもかまいません。
+
+Feature requests and bug reports are welcome via [Issues](https://github.com/ToyoshiMorioka/PLATEAUStream-TD/issues/new/choose) (Japanese or English).
+
 ## ライセンス
 
 [MIT](LICENSE)（プログラムだけ。PLATEAU・地理院タイルのデータは、それぞれの利用条件に従う）

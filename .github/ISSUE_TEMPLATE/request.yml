@@ -1,0 +1,19 @@
+name: 要望 / Feature request
+description: こうしたい、こうなるとうれしい / Ideas and requests
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        日本語でも英語でもかまいません。 / Japanese or English is fine.
+  - type: textarea
+    id: want
+    attributes:
+      label: したいこと / What you want to do
+      description: 何に使いたいか（作品・用途）も書いてもらえると、優先を決めやすくなります / The use case helps us prioritize.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: あるとよい機能・パラメータ / Suggested feature

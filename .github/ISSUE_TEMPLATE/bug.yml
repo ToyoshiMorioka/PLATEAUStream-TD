@@ -1,0 +1,44 @@
+name: 不具合 / Bug report
+description: 動かない、表示がおかしい、落ちるなど / Something does not work
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        日本語でも英語でもかまいません。 / Japanese or English is fine.
+  - type: textarea
+    id: what
+    attributes:
+      label: 起きたこと / What happened
+      description: 何をしたら、何が起きたか。画面の画像があると助かります / Steps and result. Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: td
+    attributes:
+      label: TouchDesigner のバージョン / TouchDesigner version
+      placeholder: "2025.33230"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options: ["macOS（Apple シリコン）", "macOS（Intel）", "Windows", "その他 / Other"]
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: ライセンス / License
+      placeholder: "Non-Commercial / Commercial / Pro"
+  - type: textarea
+    id: place
+    attributes:
+      label: 場所と設定 / Location and settings
+      description: Origin Lon・Origin Lat（または Place）、変えたパラメータ / Origin and changed parameters
+  - type: textarea
+    id: status
+    attributes:
+      label: Status の表示 / Status text
+      description: PLATEAUStream の Info ページの Status をそのまま貼ってください / Paste the Status parameter on the Info page
